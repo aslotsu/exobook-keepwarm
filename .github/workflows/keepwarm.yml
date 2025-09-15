@@ -11,4 +11,4 @@ jobs:
       - name: Warm up frontend (which hits backend)
         run: |
           curl -s -o /dev/null -w "%{http_code}\n" \
-          "https://exo-psi.vercel.app/?nocache=$(date +%s)"
+          "https://api.exobook.ca/"
